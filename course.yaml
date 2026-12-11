@@ -14,6 +14,7 @@ course:
   teacher: ""
   repo_slug: "mdk0103"
   pages_base: ""
+  stack_source: "poop"
   stack: []
 
 # Академические часы. Если задана разбивка, total должен быть равен сумме.
