@@ -1,0 +1,34 @@
+# Метаданные курса. Этап 1: обязательны code, title, specialty, module, repo_slug.
+# qualification, stack, group, year, study_year, semester, teacher можно
+# оставить пустыми — check_repo.py предупредит, а не остановит.
+course:
+  code: "МДК 01.03"
+  title: "Разработка мобильных приложений"
+  specialty: "09.02.07"
+  qualification: ""
+  module: "ПМ.01 Разработка модулей программного обеспечения"
+  group: ""
+  year: ""
+  study_year: 0
+  semester: 0
+  teacher: ""
+  repo_slug: "mdk0103"
+  pages_base: ""
+  stack: []
+
+# Академические часы. Если задана разбивка, total должен быть равен сумме.
+hours:
+  total: 72
+  theory: 32
+  practice: 40
+  selfstudy: 0
+  course_design: 0
+  consultation: 0
+  exam: 0
+
+build:
+  docx: true
+  pdf: true
+  pptx: true
+  figures: true
+  book: false
